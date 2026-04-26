@@ -1,0 +1,6 @@
+project_name = "Terraform-Test-Project001"
+aws_region = "ap-southeast-2"   
+vpc_cidr_block = "192.168.0.0/16"
+subnet_cidr_block = "192.168.200.0/24"
+instance_type = "t3.micro"
+ssh_allowed_ip = "0.0.0.0/0"
